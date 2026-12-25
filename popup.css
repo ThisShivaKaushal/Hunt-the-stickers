@@ -1,0 +1,29 @@
+body {
+    width: 240px;
+    padding: 12px;
+    font-family: sans-serif;
+    background: #1e1b2e;
+    color: white;
+    text-align: center;
+}
+
+#levels {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background: #ffcc33;
+    cursor: pointer;
+}
+
+.box.locked {
+    background: #555;
+    cursor: not-allowed;
+}
