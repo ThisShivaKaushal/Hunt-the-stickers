@@ -6,6 +6,28 @@
     "permissions": [
         "storage"
     ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.google.com/*",
+                "https://www.google.co.in/*"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "stickers/*"
+            ],
+            "matches": [
+                "https://www.google.com/*",
+                "https://www.google.co.in/*"
+            ]
+        }
+    ],
     "action": {
         "default_popup": "popup.html"
     }
