@@ -3,6 +3,9 @@
     "name": "Hunt the Stickers",
     "version": "0.1",
     "description": "Find the hidden stickers",
+    "permissions": [
+        "storage"
+    ],
     "action": {
         "default_popup": "popup.html"
     }
